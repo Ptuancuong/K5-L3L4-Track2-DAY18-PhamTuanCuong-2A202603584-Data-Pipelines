@@ -6,7 +6,7 @@
 - MSSV: 2A202603584
 - Lớp: L34 Track 2
 - Repo bài nộp: [https://github.com/Ptuancuong/K5-L3L4-Track2-DAY18-PhamTuanCuong-2A202603584-Data-Pipelines](https://github.com/Ptuancuong/K5-L3L4-Track2-DAY18-PhamTuanCuong-2A202603584-Data-Pipelines)
-- Commit được nộp:
+- Commit được nộp: 54620dc (code và log; commit sau chỉ cập nhật báo cáo)
 - Môi trường: Python 3.12.10, Windows 11 Pro (10.0.26200), pytest 8.4.2 trong `.venv`.
 
 ## 2. Tóm tắt cách làm
